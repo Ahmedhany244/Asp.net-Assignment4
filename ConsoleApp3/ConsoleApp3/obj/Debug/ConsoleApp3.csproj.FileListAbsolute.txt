@@ -1,0 +1,7 @@
+D:\c#sharp\Assignment4\ConsoleApp3\ConsoleApp3\bin\Debug\ConsoleApp3.exe.config
+D:\c#sharp\Assignment4\ConsoleApp3\ConsoleApp3\bin\Debug\ConsoleApp3.exe
+D:\c#sharp\Assignment4\ConsoleApp3\ConsoleApp3\bin\Debug\ConsoleApp3.pdb
+D:\c#sharp\Assignment4\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.AssemblyReference.cache
+D:\c#sharp\Assignment4\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.csproj.CoreCompileInputs.cache
+D:\c#sharp\Assignment4\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.exe
+D:\c#sharp\Assignment4\ConsoleApp3\ConsoleApp3\obj\Debug\ConsoleApp3.pdb
